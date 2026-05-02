@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Efraín- Mi portafolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar">
+    <span class="nav-logo">Efraín.</span>
+    <div class="nav-links">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#contacto" class="nav-cta">Contacto</a>
+    </div>
+  </nav>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero-section">
+      <div class="hero-eyebrow">
+        <span class="dot"></span>
+        Disponible para proyectos
+      </div>
+
+      <div class="hero-center">
+        <div class="hero-text">
+          <h1>Desarrollo <br><span class="gradient-text">soluciones</span><br>digitales.</h1>
+          <p class="hero-sub">Web · Robótica · Inteligencia Artificial</p>
+        </div>
+
+
+    <!-- SOBRE MÍ -->
+    <section id="sobre-mi" class="section-bio">
+      <div class="bio-label">/ sobre mí</div>
+      <div class="bio-layout">
+        <p class="bio-text">
+          Hola, soy <strong>Efraín</strong>. Desarrollo soluciones digitales para empresas enfocadas en desarrollo web, robótica e inteligencia artificial. Estoy en constante aprendizaje y enfocado en crear proyectos cada vez más completos. 🚀
+        </p>
+        <div class="bio-chips">
+          <span class="chip">Python</span>
+          <span class="chip">Arduino</span>
+          <span class="chip">Visión Artificial</span>
+          <span class="chip">JavaScript</span>
+          <span class="chip">CSS</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROYECTOS -->
+    <section id="proyectos" class="section-projects">
+      <div class="section-header">
+        <div class="bio-label">/ proyectos</div>
+        <h2>Lo que he construido</h2>
+      </div>
+
+      <div class="projects-grid">
+
+        <article class="project-card" data-modal="modal1">
+          <div class="card-image-wrap">
+            <img src="imagenes/vision.jpeg" alt="Mano robótica">
+            <div class="card-overlay">
+              <span class="card-tag">Robótica · IA</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Mano robótica</h3>
+            <p>Control con visión artificial y Arduino. Detecta gestos en tiempo real mediante cámara y los traduce en movimientos precisos del servo.</p>
+            <button class="btn-ver" data-modal="modal1">Ver proyecto →</button>
+          </div>
+        </article>
+
+        <article class="project-card" data-modal="modal2">
+          <div class="card-image-wrap">
+            <img src="imagenes/robot2.jpeg" alt="Robot de combate">
+            <div class="card-overlay">
+              <span class="card-tag">Robótica · Hardware</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Robot de combate</h3>
+            <p>Diseño y construcción de robot para competencias. Estructura reforzada, control remoto de baja latencia.</p>
+            <button class="btn-ver" data-modal="modal2">Ver proyecto →</button>
+          </div>
+        </article>
+
+ <article class="project-card" data-modal="modal3">
+          <div class="card-image-wrap">
+            <img src="imagenes/kenito2.png" alt="Pagina web">
+            <div class="card-overlay">
+              <span class="card-tag"> Desarollo web</span>
+            </div>
+          </div>
+          <div class="card-body">
+            <h3>Pagina web</h3>
+            <p>Diseño y desarrollo de una pagina web para una empresa de comida.</p>
+            <button class="btn-ver" data-modal="modal2">Ver proyecto →</button>
+          </div>
+        </article>
+
+        
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto" class="section-contact">
+      <div class="bio-label">/ contacto</div>
+      <h2>¿Tienes un proyecto?</h2>
+      <p>Estoy abierto a colaboraciones, freelance y aprendizaje conjunto.</p>
+      <a href="https://www.instagram.com/_juniorr_28?igsh=MXd1MGtjNXUzenE5eg==" class="btn-contact">Escríbeme →</a>
+      <br>
+
+      <div class="hero-socials">
+          <a href="https://github.com/Homieeee00" target="_blank" class="social-icon github"><i class="fab fa-github"></i></a>
+          <a href="https://www.instagram.com/_juniorr_28?igsh=MXd1MGtjNXUzenE5eg==" target="_blank" class="social-icon instagram"><i class="fab fa-instagram"></i></a>
+        </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <span>© 2025 Efraín</span>
+  </footer>
+
+  <!-- MODALES -->
+  <div id="modal1" class="project-modal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button class="close-button" aria-label="Cerrar">&times;</button>
+      <div class="modal-tag">Robótica · Inteligencia Artificial</div>
+      <h2>Mano robótica</h2>
+      <p>Proyecto que combina visión artificial con servo-motores controlados por Arduino. La cámara detecta posiciones de la mano del usuario y replica el movimiento en tiempo real con alta precisión.
+        Fue un proyecto escolar con tematica de avengers, el plus era que cuando uno abria y cerraba la mano habia un desteyo como el de iron-man. Aunque el objetivo principal era ver la forma algo mas basica de las protesis.
+      </p>
+      <div class="modal-tech">
+        <span>Arduino</span><span>Python</span><span>OpenCV</span><span>Servomotores</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal2" class="project-modal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button class="close-button" aria-label="Cerrar">&times;</button>
+      <div class="modal-tag">Robótica · Competencia</div>
+      <h2>Robot de combate</h2>
+      <p>Diseño y construcción completos de un robot para competencias. Incluye estructura reforzada, sistema de control remoto de baja latencia y mecanismo de ataque retráctil con motor DC.</p>
+      <div class="modal-tech">
+        <span>Arduino</span><span>Diseño mecánico</span><span>Motor DC</span>
+      </div>
+    </div>
+  </div>
+
+  <div id="modal3" class="project-modal" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <button class="close-button" aria-label="Cerrar">&times;</button>
+      <div class="modal-tag">Desarrollo web</div>
+      <h2>Pagina web</h2>
+      <p>Desarrollo completo del sitio web para Kenito, marca mexicana de mezclas para waffles y pancakes. El proyecto incluyó diseño visual, estructura de contenido y programación front-end, trabajando directamente con las indicaciones del cliente para plasmar su identidad de marca en cada sección. Proyecto desarrollado en equipo. Lideré el desarrollo del código front-end.</p>
+      <div class="modal-tech">
+        <span>HTML</span><span>CSS</span><span>Diseño Grafico</span><span>IA</span>
+      </div>
+    </div>
+  </div>
+
+  <script src="portafolio.js"></script>
+</body>
+</html>
