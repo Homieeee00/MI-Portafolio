@@ -616,13 +616,13 @@ footer {
   main { padding: 0 18px; gap: 72px; }
 
   /* Hero */
-  .hero-section {
-    min-height: 100svh;
-    padding-top: 90px;
-    padding-bottom: 48px;
-    justify-content: flex-start;
-    gap: 32px;
-  }
+ .hero-section {
+  min-height: auto;  /* era 100svh */
+  padding-top: 90px;
+  padding-bottom: 20px;  /* era 48px */
+  justify-content: flex-start;
+  gap: 32px;
+}
   .hero-eyebrow { margin-bottom: 0; font-size: 11px; }
   .hero-center {
     flex-direction: column-reverse;
